@@ -1,0 +1,51 @@
+{"ts": 1796574124.718097, "level": "INFO", "component": "conversion-server", "event": "mqtt_connected", "reason": "Success"}
+{"ts": 1796574124.718455, "level": "INFO", "component": "conversion-server", "event": "mqtt_subscribed", "topic": "sdt/mqtt2coap"}
+{"ts": 1796574124.720099, "level": "INFO", "component": "conversion-server", "event": "READY", "mqtt": "127.0.0.1:1883", "coap": "127.0.0.1:5683", "topic_in": "sdt/mqtt2coap", "topic_out": "sdt/coap2mqtt", "poll_interval": 1.0, "workers": 1, "pid": 27856}
+{"ts": 1796574124.721292, "level": "INFO", "component": "conversion-server", "event": "c2m_poll", "poll_ts": 1796574124.720223, "result": "empty"}
+{"ts": 1796574125.726765, "level": "INFO", "component": "conversion-server", "event": "c2m_poll", "poll_ts": 1796574125.7259433, "result": "empty"}
+{"ts": 1796574126.731825, "level": "INFO", "component": "conversion-server", "event": "c2m_poll", "poll_ts": 1796574126.7309282, "result": "empty"}
+{"ts": 1796574127.735292, "level": "INFO", "component": "conversion-server", "event": "c2m_poll", "poll_ts": 1796574127.7339706, "id": "smoke-coap2mqtt-000002", "result": "new", "receive_ts": 1796574127.735221}
+{"ts": 1796574127.735927, "level": "INFO", "component": "conversion-server", "event": "c2m_publish", "id": "smoke-coap2mqtt-000002", "published": true, "end_ts": 1796574127.7359068, "delay_s": 0.000686}
+{"ts": 1796574128.741797, "level": "INFO", "component": "conversion-server", "event": "c2m_poll", "poll_ts": 1796574128.740452, "id": "smoke-coap2mqtt-000004", "result": "new", "receive_ts": 1796574128.7417278}
+{"ts": 1796574128.742406, "level": "INFO", "component": "conversion-server", "event": "c2m_publish", "id": "smoke-coap2mqtt-000004", "published": true, "end_ts": 1796574128.7423828, "delay_s": 0.000655}
+{"ts": 1796574129.749564, "level": "INFO", "component": "conversion-server", "event": "c2m_poll", "poll_ts": 1796574129.748197, "id": "smoke-coap2mqtt-000005", "result": "new", "receive_ts": 1796574129.7495167}
+{"ts": 1796574129.750102, "level": "INFO", "component": "conversion-server", "event": "c2m_publish", "id": "smoke-coap2mqtt-000005", "published": true, "end_ts": 1796574129.7500846, "delay_s": 0.000568}
+{"ts": 1796574130.753824, "level": "INFO", "component": "conversion-server", "event": "c2m_poll", "poll_ts": 1796574130.7522457, "id": "smoke-coap2mqtt-000007", "result": "new", "receive_ts": 1796574130.7537572}
+{"ts": 1796574130.75439, "level": "INFO", "component": "conversion-server", "event": "c2m_publish", "id": "smoke-coap2mqtt-000007", "published": true, "end_ts": 1796574130.7543714, "delay_s": 0.000614}
+{"ts": 1796574131.76136, "level": "INFO", "component": "conversion-server", "event": "c2m_poll", "poll_ts": 1796574131.7601032, "id": "smoke-coap2mqtt-000009", "result": "new", "receive_ts": 1796574131.7613044}
+{"ts": 1796574131.761848, "level": "INFO", "component": "conversion-server", "event": "c2m_publish", "id": "smoke-coap2mqtt-000009", "published": true, "end_ts": 1796574131.7618315, "delay_s": 0.000527}
+{"ts": 1796574132.768312, "level": "INFO", "component": "conversion-server", "event": "c2m_poll", "poll_ts": 1796574132.767036, "id": "smoke-coap2mqtt-000010", "result": "new", "receive_ts": 1796574132.7682557}
+{"ts": 1796574132.768825, "level": "INFO", "component": "conversion-server", "event": "c2m_publish", "id": "smoke-coap2mqtt-000010", "published": true, "end_ts": 1796574132.768813, "delay_s": 0.000557}
+{"ts": 1796574133.773143, "level": "INFO", "component": "conversion-server", "event": "c2m_poll", "poll_ts": 1796574133.772035, "id": "smoke-coap2mqtt-000014", "result": "new", "receive_ts": 1796574133.773095}
+{"ts": 1796574133.773688, "level": "INFO", "component": "conversion-server", "event": "c2m_publish", "id": "smoke-coap2mqtt-000014", "published": true, "end_ts": 1796574133.773667, "delay_s": 0.000572}
+{"ts": 1796574134.775852, "level": "INFO", "component": "conversion-server", "event": "c2m_poll", "poll_ts": 1796574134.77497, "id": "smoke-coap2mqtt-000017", "result": "new", "receive_ts": 1796574134.7758107}
+{"ts": 1796574134.776314, "level": "INFO", "component": "conversion-server", "event": "c2m_publish", "id": "smoke-coap2mqtt-000017", "published": true, "end_ts": 1796574134.7763028, "delay_s": 0.000492}
+{"ts": 1796574135.782962, "level": "INFO", "component": "conversion-server", "event": "c2m_poll", "poll_ts": 1796574135.78199, "id": "smoke-coap2mqtt-000021", "result": "new", "receive_ts": 1796574135.7829156}
+{"ts": 1796574135.783432, "level": "INFO", "component": "conversion-server", "event": "c2m_publish", "id": "smoke-coap2mqtt-000021", "published": true, "end_ts": 1796574135.78342, "delay_s": 0.000504}
+{"ts": 1796574136.787748, "level": "INFO", "component": "conversion-server", "event": "c2m_poll", "poll_ts": 1796574136.7865603, "id": "smoke-coap2mqtt-000024", "result": "new", "receive_ts": 1796574136.7876973}
+{"ts": 1796574136.788342, "level": "INFO", "component": "conversion-server", "event": "c2m_publish", "id": "smoke-coap2mqtt-000024", "published": true, "end_ts": 1796574136.7883182, "delay_s": 0.000621}
+{"ts": 1796574137.793492, "level": "INFO", "component": "conversion-server", "event": "c2m_poll", "poll_ts": 1796574137.7920249, "id": "smoke-coap2mqtt-000027", "result": "new", "receive_ts": 1796574137.7934442}
+{"ts": 1796574137.794061, "level": "INFO", "component": "conversion-server", "event": "c2m_publish", "id": "smoke-coap2mqtt-000027", "published": true, "end_ts": 1796574137.7940407, "delay_s": 0.000597}
+{"ts": 1796574138.79545, "level": "INFO", "component": "conversion-server", "event": "c2m_poll", "poll_ts": 1796574138.7944937, "id": "smoke-coap2mqtt-000031", "result": "new", "receive_ts": 1796574138.795406}
+{"ts": 1796574138.795937, "level": "INFO", "component": "conversion-server", "event": "c2m_publish", "id": "smoke-coap2mqtt-000031", "published": true, "end_ts": 1796574138.7959232, "delay_s": 0.000517}
+{"ts": 1796574139.801286, "level": "INFO", "component": "conversion-server", "event": "c2m_poll", "poll_ts": 1796574139.800281, "id": "smoke-coap2mqtt-000036", "result": "new", "receive_ts": 1796574139.8012426}
+{"ts": 1796574139.801808, "level": "INFO", "component": "conversion-server", "event": "c2m_publish", "id": "smoke-coap2mqtt-000036", "published": true, "end_ts": 1796574139.801789, "delay_s": 0.000546}
+{"ts": 1796574140.809103, "level": "INFO", "component": "conversion-server", "event": "c2m_poll", "poll_ts": 1796574140.8080802, "id": "smoke-coap2mqtt-000041", "result": "new", "receive_ts": 1796574140.809054}
+{"ts": 1796574140.809569, "level": "INFO", "component": "conversion-server", "event": "c2m_publish", "id": "smoke-coap2mqtt-000041", "published": true, "end_ts": 1796574140.809557, "delay_s": 0.000503}
+{"ts": 1796574141.815197, "level": "INFO", "component": "conversion-server", "event": "c2m_poll", "poll_ts": 1796574141.81406, "id": "smoke-coap2mqtt-000046", "result": "new", "receive_ts": 1796574141.8151488}
+{"ts": 1796574141.81569, "level": "INFO", "component": "conversion-server", "event": "c2m_publish", "id": "smoke-coap2mqtt-000046", "published": true, "end_ts": 1796574141.8156729, "delay_s": 0.000524}
+{"ts": 1796574142.823499, "level": "INFO", "component": "conversion-server", "event": "c2m_poll", "poll_ts": 1796574142.8222957, "id": "smoke-coap2mqtt-000051", "result": "new", "receive_ts": 1796574142.823456}
+{"ts": 1796574142.823956, "level": "INFO", "component": "conversion-server", "event": "c2m_publish", "id": "smoke-coap2mqtt-000051", "published": true, "end_ts": 1796574142.823939, "delay_s": 0.000483}
+{"ts": 1796574143.828642, "level": "INFO", "component": "conversion-server", "event": "c2m_poll", "poll_ts": 1796574143.827463, "id": "smoke-coap2mqtt-000056", "result": "new", "receive_ts": 1796574143.828601}
+{"ts": 1796574143.829063, "level": "INFO", "component": "conversion-server", "event": "c2m_publish", "id": "smoke-coap2mqtt-000056", "published": true, "end_ts": 1796574143.829053, "delay_s": 0.000452}
+{"ts": 1796574144.831414, "level": "INFO", "component": "conversion-server", "event": "c2m_poll", "poll_ts": 1796574144.8301592, "id": "smoke-coap2mqtt-000060", "result": "new", "receive_ts": 1796574144.8313642}
+{"ts": 1796574144.831881, "level": "INFO", "component": "conversion-server", "event": "c2m_publish", "id": "smoke-coap2mqtt-000060", "published": true, "end_ts": 1796574144.8318622, "delay_s": 0.000498}
+{"ts": 1796574145.834618, "level": "INFO", "component": "conversion-server", "event": "c2m_poll", "poll_ts": 1796574145.8333902, "id": "smoke-coap2mqtt-000060", "result": "skip_duplicate"}
+{"ts": 1796574146.837162, "level": "INFO", "component": "conversion-server", "event": "c2m_poll", "poll_ts": 1796574146.8359606, "id": "smoke-coap2mqtt-000060", "result": "skip_duplicate"}
+{"ts": 1796574147.847324, "level": "INFO", "component": "conversion-server", "event": "c2m_poll", "poll_ts": 1796574147.845476, "id": "smoke-coap2mqtt-000060", "result": "skip_duplicate"}
+{"ts": 1796574148.853909, "level": "INFO", "component": "conversion-server", "event": "c2m_poll", "poll_ts": 1796574148.8528101, "id": "smoke-coap2mqtt-000060", "result": "skip_duplicate"}
+{"ts": 1796574149.863302, "level": "INFO", "component": "conversion-server", "event": "c2m_poll", "poll_ts": 1796574149.8619955, "id": "smoke-coap2mqtt-000060", "result": "skip_duplicate"}
+{"ts": 1796574150.866873, "level": "INFO", "component": "conversion-server", "event": "c2m_poll", "poll_ts": 1796574150.865498, "id": "smoke-coap2mqtt-000060", "result": "skip_duplicate"}
+{"ts": 1796574151.87134, "level": "INFO", "component": "conversion-server", "event": "c2m_poll", "poll_ts": 1796574151.8702633, "id": "smoke-coap2mqtt-000060", "result": "skip_duplicate"}
+{"ts": 1796574152.87671, "level": "INFO", "component": "conversion-server", "event": "c2m_poll", "poll_ts": 1796574152.875196, "id": "smoke-coap2mqtt-000060", "result": "skip_duplicate"}
+{"ts": 1796574153.884018, "level": "INFO", "component": "conversion-server", "event": "c2m_poll", "poll_ts": 1796574153.8829522, "id": "smoke-coap2mqtt-000060", "result": "skip_duplicate"}

@@ -1,0 +1,24 @@
+{
+  "name": "R1_mqtt2coap",
+  "direction": "mqtt2coap",
+  "mode": "ramp",
+  "reps": 10,
+  "rep_seconds": 60.0,
+  "base_per_min": 10,
+  "increment": 10,
+  "count": 550,
+  "payload_size": 1024,
+  "poll_interval": 1.0,
+  "get_interval": 0.1,
+  "workers": 1,
+  "sample_interval": 0.5,
+  "start_delay": 2.0,
+  "drain": 10.0,
+  "endpoints": {
+    "mqtt": "127.0.0.1:1883/tcp",
+    "coap": "127.0.0.1:5683/udp",
+    "topic_in": "sdt/mqtt2coap",
+    "topic_out": "sdt/coap2mqtt"
+  },
+  "finished_at": "2026-12-06T23:34:02"
+}

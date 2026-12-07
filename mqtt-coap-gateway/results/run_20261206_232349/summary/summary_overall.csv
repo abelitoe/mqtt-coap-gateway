@@ -1,0 +1,3 @@
+scenario,direction,mode,rate_per_s,reps,payload_chars,poll_interval_s,n_sent,n_delivered,success_pct_pooled,loss_pct_pooled,success_pct_mean_of_reps,loss_pct_mean_of_reps,e2e_delay_mean_s,e2e_delay_p95_s,conv_delay_mean_s,conv_delay_p95_s,cpu_mean_pct,cpu_peak_pct,cpu_p95_pct,cpu_norm_mean_pct,mem_mean_mb,mem_peak_mb,mem_p95_mb
+R1_mqtt2coap,mqtt2coap,ramp,,10,1024,1.0,550,550,100.0,0.0,100.0,0.0,0.055995360721241345,0.10590029954910274,0.0016930454545454547,0.002103349999999999,0.0,0.0,0.0,0.0,4.063029787234042,4.11,4.11
+R2_coap2mqtt,coap2mqtt,ramp,,10,1024,1.0,550,449,81.63636363636364,18.363636363636363,88.61309523809524,11.386904761904763,0.4039604122229833,0.8367193698883056,0.0005775857461024499,0.0006427999999999996,0.0,0.0,0.0,0.0,4.066425531914893,4.13,4.13

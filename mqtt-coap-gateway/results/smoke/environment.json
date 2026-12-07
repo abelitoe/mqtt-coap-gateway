@@ -1,0 +1,40 @@
+{
+  "platform": "Windows-11-10.0.26200-SP0",
+  "machine": "AMD64",
+  "python": "3.14.7",
+  "cpu_logical": 16,
+  "cpu_physical": 8,
+  "ram_gb": 31.11,
+  "args": {
+    "scenarios": [
+      "R1",
+      "R2"
+    ],
+    "run_id": "smoke",
+    "out": "C:\\Users\\abelw\\Downloads\\mqtt-coap-gateway\\mqtt-coap-gateway\\results",
+    "reps": 3,
+    "rep_seconds": 6.0,
+    "base_per_min": 10,
+    "increment": 10,
+    "count": 200,
+    "payload_size": 1024,
+    "poll_interval": 1.0,
+    "get_interval": 0.1,
+    "workers": 1,
+    "sample_interval": 0.5,
+    "start_delay": 2.0,
+    "drain": 10.0,
+    "mqtt_host": "127.0.0.1",
+    "mqtt_port": 1883,
+    "coap_host": "127.0.0.1",
+    "coap_port": 5683,
+    "start_broker": true,
+    "pcap_iface": null
+  },
+  "ver_paho": "?",
+  "ver_aiocoap": "?",
+  "ver_psutil": "7.2.2",
+  "ver_pandas": "3.1.2",
+  "ver_scapy": "2.8.0",
+  "mosquitto": "mosquitto version 2.1.4"
+}

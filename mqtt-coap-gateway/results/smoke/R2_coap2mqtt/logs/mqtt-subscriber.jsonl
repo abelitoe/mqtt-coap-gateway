@@ -1,0 +1,19 @@
+{"ts": 1796574124.678351, "level": "INFO", "component": "mqtt-subscriber", "event": "READY", "topic": "sdt/coap2mqtt"}
+{"ts": 1796574127.735755, "level": "INFO", "component": "mqtt-subscriber", "event": "received", "id": "smoke-coap2mqtt-000002", "recv_ts": 1796574127.7356339, "integrity_ok": true, "bytes": 1301}
+{"ts": 1796574128.742359, "level": "INFO", "component": "mqtt-subscriber", "event": "received", "id": "smoke-coap2mqtt-000004", "recv_ts": 1796574128.742246, "integrity_ok": true, "bytes": 1299}
+{"ts": 1796574129.750007, "level": "INFO", "component": "mqtt-subscriber", "event": "received", "id": "smoke-coap2mqtt-000005", "recv_ts": 1796574129.7499273, "integrity_ok": true, "bytes": 1300}
+{"ts": 1796574130.754316, "level": "INFO", "component": "mqtt-subscriber", "event": "received", "id": "smoke-coap2mqtt-000007", "recv_ts": 1796574130.7542222, "integrity_ok": true, "bytes": 1301}
+{"ts": 1796574131.761778, "level": "INFO", "component": "mqtt-subscriber", "event": "received", "id": "smoke-coap2mqtt-000009", "recv_ts": 1796574131.7616944, "integrity_ok": true, "bytes": 1301}
+{"ts": 1796574132.768765, "level": "INFO", "component": "mqtt-subscriber", "event": "received", "id": "smoke-coap2mqtt-000010", "recv_ts": 1796574132.7686813, "integrity_ok": true, "bytes": 1300}
+{"ts": 1796574133.77359, "level": "INFO", "component": "mqtt-subscriber", "event": "received", "id": "smoke-coap2mqtt-000014", "recv_ts": 1796574133.7735069, "integrity_ok": true, "bytes": 1302}
+{"ts": 1796574134.776241, "level": "INFO", "component": "mqtt-subscriber", "event": "received", "id": "smoke-coap2mqtt-000017", "recv_ts": 1796574134.7761703, "integrity_ok": true, "bytes": 1301}
+{"ts": 1796574135.783367, "level": "INFO", "component": "mqtt-subscriber", "event": "received", "id": "smoke-coap2mqtt-000021", "recv_ts": 1796574135.7832892, "integrity_ok": true, "bytes": 1301}
+{"ts": 1796574136.788117, "level": "INFO", "component": "mqtt-subscriber", "event": "received", "id": "smoke-coap2mqtt-000024", "recv_ts": 1796574136.7880478, "integrity_ok": true, "bytes": 1302}
+{"ts": 1796574137.793946, "level": "INFO", "component": "mqtt-subscriber", "event": "received", "id": "smoke-coap2mqtt-000027", "recv_ts": 1796574137.7938588, "integrity_ok": true, "bytes": 1302}
+{"ts": 1796574138.795842, "level": "INFO", "component": "mqtt-subscriber", "event": "received", "id": "smoke-coap2mqtt-000031", "recv_ts": 1796574138.795769, "integrity_ok": true, "bytes": 1302}
+{"ts": 1796574139.801708, "level": "INFO", "component": "mqtt-subscriber", "event": "received", "id": "smoke-coap2mqtt-000036", "recv_ts": 1796574139.8016238, "integrity_ok": true, "bytes": 1302}
+{"ts": 1796574140.8095, "level": "INFO", "component": "mqtt-subscriber", "event": "received", "id": "smoke-coap2mqtt-000041", "recv_ts": 1796574140.8094265, "integrity_ok": true, "bytes": 1301}
+{"ts": 1796574141.815596, "level": "INFO", "component": "mqtt-subscriber", "event": "received", "id": "smoke-coap2mqtt-000046", "recv_ts": 1796574141.8155246, "integrity_ok": true, "bytes": 1302}
+{"ts": 1796574142.823875, "level": "INFO", "component": "mqtt-subscriber", "event": "received", "id": "smoke-coap2mqtt-000051", "recv_ts": 1796574142.8238094, "integrity_ok": true, "bytes": 1302}
+{"ts": 1796574143.828987, "level": "INFO", "component": "mqtt-subscriber", "event": "received", "id": "smoke-coap2mqtt-000056", "recv_ts": 1796574143.8289185, "integrity_ok": true, "bytes": 1301}
+{"ts": 1796574144.831788, "level": "INFO", "component": "mqtt-subscriber", "event": "received", "id": "smoke-coap2mqtt-000060", "recv_ts": 1796574144.8317158, "integrity_ok": true, "bytes": 1302}
