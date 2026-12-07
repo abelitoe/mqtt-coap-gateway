@@ -1,0 +1,10 @@
+# Menjalankan MQTT broker sebagai container terpisah:  docker compose up -d
+services:
+  mosquitto:
+    image: eclipse-mosquitto:2
+    container_name: mcgw-mosquitto
+    ports:
+      - "1883:1883"
+    volumes:
+      - ./config/mosquitto.conf:/mosquitto/config/mosquitto.conf:ro
+    restart: unless-stopped

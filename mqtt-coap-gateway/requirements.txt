@@ -1,0 +1,7 @@
+paho-mqtt>=2.0,<3
+aiocoap>=0.4.7
+psutil>=5.9
+pandas>=2.0
+matplotlib>=3.7
+# opsional: pembuat payload acak memakai packet generator scapy (sesuai ketentuan tugas)
+scapy>=2.5
